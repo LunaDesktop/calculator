@@ -3,6 +3,17 @@
 Kalkulator standardowy i naukowy środowiska Luna na libLunie. Cała arytmetyka
 wykonuje się lokalnie w aplikacji — bez GTK, bez bazy danych i bez sieci.
 
+![Tryb standardowy](../../docs/images/calculator-standard.png)
+
+![Historia obliczeń](../../docs/images/calculator-history.png)
+
+![Tryb naukowy](../../docs/images/calculator-scientific.png)
+
+![Menu aplikacji](../../docs/images/calculator-menu.png)
+
+![Ustawienia](../../docs/images/calculator-settings.png)
+
+![O kalkulatorze](../../docs/images/calculator-about.png)
 
 ## Funkcje
 
@@ -33,14 +44,11 @@ wykonuje się lokalnie w aplikacji — bez GTK, bez bazy danych i bez sieci.
 ## Uruchamianie
 
 ```sh
-cargo run --release --locked
-cargo run --release --locked -- --scientific
-cargo test --lib
-cargo run --bin preview
+cargo run --manifest-path apps/luna-calculator/Cargo.toml
+cargo run --manifest-path apps/luna-calculator/Cargo.toml -- --scientific
+cargo test --manifest-path apps/luna-calculator/Cargo.toml --lib
+cargo run --manifest-path apps/luna-calculator/Cargo.toml --bin preview
 ```
-
-Wymaga kompozytora Selene. libLunę `cargo` pobiera z repozytorium
-https://github.com/LunaDesktop/libLuna.
 
 ## Skróty
 
